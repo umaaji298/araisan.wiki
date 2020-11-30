@@ -6,6 +6,9 @@
 ## 探索者の手帳
 - [1](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3)
 
-- [2](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(2))
-
 - [3](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(3))
+
+## 創作全般
+- 大塚英志ものがたり創作講座メモ
+
+- [ホラー創作メモ](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(2))
