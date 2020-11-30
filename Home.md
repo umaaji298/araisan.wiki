@@ -11,6 +11,6 @@
 - [4](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(4))
 
 ## 創作全般
-- 大塚英志ものがたり創作講座メモ
+- [ものがたり創作講座メモ](https://github.com/umaaji298/araisan/wiki/%E5%A4%A7%E5%A1%9A%E8%8B%B1%E5%BF%97%E7%89%A9%E8%AA%9E%E5%89%B5%E4%BD%9C%E3%83%A1%E3%83%A2)
 
 - [ホラー創作メモ](https://github.com/umaaji298/araisan/wiki/%E3%83%9B%E3%83%A9%E3%83%BC%E5%89%B5%E4%BD%9C%E3%83%A1%E3%83%A2)
