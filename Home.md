@@ -11,6 +11,6 @@
 - [4](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(4))
 
 ## 創作全般
-- [ものがたり創作講座メモ](https://github.com/umaaji298/araisan/wiki/%E7%89%A9%E8%AA%9E%E5%89%B5%E4%BD%9C%E3%83%A1%E3%83%A2)
+- [ものがたり創作講座メモ](https://github.com/umaaji298/araisan/wiki/%E7%89%A9%E8%AA%9E%E5%89%B5%E4%BD%9C%E3%83%A1%E3%83%A2(1))
 
 - [ホラー創作メモ](https://github.com/umaaji298/araisan/wiki/%E3%83%9B%E3%83%A9%E3%83%BC%E5%89%B5%E4%BD%9C%E3%83%A1%E3%83%A2)
