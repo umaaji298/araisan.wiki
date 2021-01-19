@@ -10,6 +10,7 @@
 [1](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3) / 
 [3](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(3)) / 
 [4](https://github.com/umaaji298/araisan/wiki/%E6%8E%A2%E7%B4%A2%E8%80%85%E3%81%AE%E6%89%8B%E5%B8%B3(4)) / 
+[5](https://github.com/umaaji298/araisan/wiki/5)
 
 ## 創作全般
 - ものがたり創作講座メモ 
